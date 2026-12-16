@@ -51,6 +51,14 @@ The application features a warrior character, an enemy, an inventory system, wea
 4. Run `Main.java`.
 5. View the game output in the console.
 
+   
+## Video Demonstration
+
+A video demonstration of the RPG Inventory Game is available on YouTube.
+
+[Watch the Project Demonstration](https://youtu.be/-_F-HgPFBqc) 
+
+
 ## Author
 
 Created as a Java programming project.
